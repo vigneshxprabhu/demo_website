@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block body %}
+<h3>Login Page</h3>
+
+<form method="POST">
+    <input name="username" class="form-control mb-2" placeholder="Username">
+    <input name="password" class="form-control mb-2" placeholder="Password">
+    <button class="btn btn-primary">Login</button>
+</form>
+
+{% if result %}
+<div class="alert alert-info mt-3">
+    {{ result }}
+</div>
+{% endif %}
+{% endblock %}
